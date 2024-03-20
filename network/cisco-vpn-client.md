@@ -1,8 +1,8 @@
 # Cisco VPN Client
 
-Setup Cisco AnyConnect
+Install AnyConnect
 
-1. [AnyConnect - Microsoft Store](https://www.microsoft.com/store/productId/9WZDNCRDJ8LH)
+1. Install [AnyConnect - Microsoft Store](https://www.microsoft.com/store/productId/9WZDNCRDJ8LH)
 1. Open AnyConnect > Settings > Block Untrusted Servers > OFF.
 
 Connect to VPN
