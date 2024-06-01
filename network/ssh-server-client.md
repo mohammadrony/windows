@@ -33,3 +33,9 @@ Connect VM
 ```bash
 ssh user@host
 ```
+
+SCP from windows
+
+```bash
+scp -T 'user@host:"C:\path to file\file.txt"' ./
+```
