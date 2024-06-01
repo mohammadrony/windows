@@ -3,16 +3,34 @@
 ## Install feature
 
 1. Open Settings, select System, then select Optional Features.
-1. Select Add a feature if not installed:
+2. Select Add a feature if not installed:
    - Find OpenSSH Client, then select Install
    - Find OpenSSH Server, then select Install
 
-## Start Service
+## Add Public key authentication
 
-1. Open the Services desktop app. (type `services.msc` in the search box)
-1. Find OpenSSH SSH Server in the service list and double-click.
-1. In General tab, change Startup type to Automatic.
-1. Select to start the service and select Ok.
+[Setting up OpenSSH for Windows using public key authentication](https://stackoverflow.com/questions/16212816/setting-up-openssh-for-windows-using-public-key-authentication)
+
+- Update permission in `$env:USERPROFILE\.ssh\authorized_keys` file.
+
+   1. Properties > Security > Advanced > `Disable inheritance` > Save.
+   2. Create Full Access permission for `SYSTEM` and `Administrator` User.
+
+- Update config in `C:\ProgramData\ssh\sshd_config` file.
+
+   1. **Uncomment** `PubkeyAuthentication yes`
+   2. **Comment** following segment
+
+      ```sshd_config
+      Match Group administrators
+      AuthorizedKeysFile __PROGRAMDATA__/ssh/administrators_authorized_keys
+      ```
+
+- Restart OpenSSH Server service.
+
+   1. Start Menu > Run > `services.msc`
+   2. Restart OpenSSH Server.
+   3. Change Startup type to Automatic.
 
 ## Create Connection
 
