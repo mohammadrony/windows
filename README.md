@@ -1,5 +1,5 @@
-# Windows
+# Windows Administration
 
-- [RAM](./RAM)
+- [Memory](./memory)
 - [Network](./network/)
 - [Users](./user)
