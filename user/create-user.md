@@ -1,6 +1,4 @@
-# User Management
-
-## Create User
+# Create User
 
 1. Open Settings, select Accounts then select Other users
 2. Select Add someone else to this PC
